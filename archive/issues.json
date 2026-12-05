@@ -1,5 +1,15 @@
 [
   {
+    "number": 5,
+    "range": "Nov. 28 – Dec. 4, 2026",
+    "title": "Inside story: Safavi appointment, intel ministry shakeup signal security overhaul in Iran",
+    "pages": 40,
+    "stories": 6,
+    "thumb": "thumbs/5.jpg",
+    "added": "2026-12-05",
+    "url": "/"
+  },
+  {
     "number": 4,
     "range": "Nov. 21–27, 2026",
     "title": "Deep Dive: Sovereignty arbitrage and the proxy question in Yemen",
@@ -7,7 +17,7 @@
     "stories": 6,
     "thumb": "thumbs/4.jpg",
     "added": "2026-11-27",
-    "url": "/"
+    "url": "/issues/4/"
   },
   {
     "number": 3,
