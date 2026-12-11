@@ -1,5 +1,15 @@
 [
   {
+    "number": 6,
+    "range": "Dec. 5–11, 2026",
+    "title": "Will China-GCC consensus lead to rethink of Iran’s regional role?",
+    "pages": 41,
+    "stories": 6,
+    "thumb": "thumbs/6.jpg",
+    "added": "2026-12-11",
+    "url": "/"
+  },
+  {
     "number": 5,
     "range": "Nov. 28 – Dec. 4, 2026",
     "title": "Inside story: Safavi appointment, intel ministry shakeup signal security overhaul in Iran",
@@ -7,7 +17,7 @@
     "stories": 6,
     "thumb": "thumbs/5.jpg",
     "added": "2026-12-05",
-    "url": "/"
+    "url": "/issues/5/"
   },
   {
     "number": 4,
