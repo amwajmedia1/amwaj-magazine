@@ -1,5 +1,15 @@
 [
   {
+    "number": 7,
+    "range": "Dec. 12–18, 2026",
+    "title": "Deep Dive: Will ECO help bail out Iran’s economy?",
+    "pages": 44,
+    "stories": 6,
+    "thumb": "thumbs/7.jpg",
+    "added": "2026-12-19",
+    "url": "/"
+  },
+  {
     "number": 6,
     "range": "Dec. 5–11, 2026",
     "title": "Will China-GCC consensus lead to rethink of Iran’s regional role?",
@@ -7,7 +17,7 @@
     "stories": 6,
     "thumb": "thumbs/6.jpg",
     "added": "2026-12-11",
-    "url": "/"
+    "url": "/issues/6/"
   },
   {
     "number": 5,
